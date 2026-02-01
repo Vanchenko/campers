@@ -1,0 +1,130 @@
+.camper_cart_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid #DADDE1;
+    border-radius: 20px;
+    padding: 24px;
+    width: 888px;
+    position: relative;
+}
+
+.camper_item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+    min-width: 0;
+}
+
+.camper_photo {
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.camper_title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0;
+}
+
+.camper_name {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.33;
+    color: #101828;
+}
+
+.heart {
+    fill: #101828;
+}
+
+.heartActive {
+    fill: #E44848;
+}
+
+.heart_button {
+    border: none;
+    cursor: pointer;
+    background-color: #fff;
+    margin-left: 12px;
+}
+
+.metaRow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.metaGroup {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+}
+
+.camper_icon_star {
+    fill: #FFC531;
+}
+
+.rating_vaLue {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #101828;
+}
+
+.reviewsLink {
+    border: 0;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font: inherit;
+    color: #101828;
+}
+
+.locationText {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #101828;
+    max-width: 240px;
+    /* подгони под дизайн */
+}
+
+.camper_descr {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #475467;
+    max-width: 100%;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+
+.camper_button {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 166px;
+    height: 56px;
+    color: #ffffff;
+    background-color: #E44848;
+    border-radius: 200px;
+    text-decoration: none;
+    margin: 24px 0 0 0px;
+}
+
+.camper_button:hover {
+    background-color: #D84343;
+}

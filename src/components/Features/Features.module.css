@@ -1,0 +1,56 @@
+.features_container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 631px;
+    background-color: #F7F7F7;
+    border-radius: 10px;
+    padding: 44px 52px;
+}
+
+.camper_param_wrapper {
+    display: flex;
+    gap: 8px;
+    width: 527px;
+    background-color: #F7F7F7;
+}
+
+.camper_param {
+    height: 48px;
+    background-color: #F2F4F7;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0px 18px;
+}
+
+.vehicle_det_wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.features_det_title {
+    margin: 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #DADDE1;
+}
+
+.features_list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    margin: 24px 0 0 0;
+}
+
+.features_item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.features_item_text {
+    color: #101828;
+}

@@ -1,0 +1,9 @@
+.error {
+  padding: 12px 16px;
+  border: 1px solid #d84343;
+  border-radius: 12px;
+  background: #fff5f5;
+  color: #101828;
+  font-size: 16px;
+  line-height: 24px;
+}

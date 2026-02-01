@@ -1,0 +1,196 @@
+.search_wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 488px;
+}
+
+.location_label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #6C717B;
+}
+
+.inputWrapper {
+  position: relative;
+  color: #6c717b;
+}
+
+.inputWrapper:has(.location_input:not(:placeholder-shown)),
+.inputWrapper:has(.location_input:focus) {
+  color: #101828;
+}
+
+.icon_city_input {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  fill: currentColor;
+  pointer-events: none;
+}
+
+.location_input {
+  width: 360px;
+  height: 56px;
+  border-radius: 12px;
+  background-color: #F7F7F7;
+  border: none;
+  margin-top: 8px;
+  padding-left: 44px;
+  color: inherit;
+}
+
+.location_input::placeholder {
+  color: #6c717b;
+}
+
+.location_input:focus {
+  outline: none;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #dadde1;
+  border-radius: 10px;
+  padding: 6px;
+  margin: 0;
+  list-style: none;
+  z-index: 20;
+  max-height: 220px;
+  overflow-y: auto;
+  color: #101828;
+}
+
+.dropdown_item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.dropdown_item:hover {
+  background: #f7f7f7;
+}
+
+.filters_label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #475467;
+  margin-top: 40px;
+}
+
+.title_veh_equip {
+  font-weight: 600;
+  font-size: 20px;
+  font-style: bold;
+  color: #101828;
+  margin-top: 32px;
+}
+
+.card_title_fully {
+  display: block;
+  text-align: center;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.1;
+  letter-spacing: -0.08px;
+  margin: 0;
+}
+
+.camper_icon {
+  width: 32px;
+  height: 32px;
+  color: #101828;
+  flex-shrink: 0;
+  display: block;
+}
+
+.equip_param_wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid #DADDE1;
+  padding-top: 24px;
+}
+
+.equip_param {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.08px;
+  width: 112px;
+  height: 96px;
+  background-color: #ffffff;
+  border: 1px solid #DADDE1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 16px 16px;
+  user-select: none;
+  cursor: pointer;
+}
+
+.equip_param:has(input:checked) {
+  border: 2px solid #e44848;
+}
+
+.equip_radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.buttons_wrapper {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.search_button {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 166px;
+  height: 56px;
+  color: #ffffff;
+  background-color: #E44848;
+  border-radius: 200px;
+  text-decoration: none;
+  border: none;
+}
+
+.search_button:hover {
+  background-color: #D84343;
+}
+
+.clear_button {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  width: 166px;
+  height: 56px;
+  background-color: #E44848;
+  color: #ffffff;
+  border-radius: 200px;
+  border: none;
+  padding: 0;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.clear_button:hover {
+  background-color: #D84343;
+}

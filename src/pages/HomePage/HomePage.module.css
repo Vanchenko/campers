@@ -1,0 +1,52 @@
+.hero {
+  min-height: calc(100vh - 72px);
+  /* 72px — высота header */
+  background-image: url('/hero_back_image.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.inner {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 48px;
+  color: #f7f7f7;
+  margin: 0;
+}
+
+.text {
+  margin-top: 16px;
+  font-size: 24px;
+  color: #f7f7f7;
+}
+
+.hero_button {
+  margin-top: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 173px;
+  height: 56px;
+  border-radius: 200px;
+  background-color: #e44848;
+
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.hero_button:hover {
+  background-color: #d84343;
+}
